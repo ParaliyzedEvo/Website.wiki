@@ -1,36 +1,53 @@
 ### 9/9/2024
 **Notes**
+
 Just a hotfix today, will be done writing the skin section of my website by tmw (hopefully). Edit: I did some things today like the home.html and skin-websites in the osu-skin folder and decided to launch them out early. I also did/add stuff today.
+
 **Files**
 - Changed the size oif all tablet.png and reduced it by 67px
 - Deleted style1.css and style4.css as it's getting replaced by the skinlayout.css in the osu-folder
+
 **stuff.html**
+
 - Fixed a thing where it would dupe the links and lists
+
 **stuff.css**
+
 - Specified a font under the itemLink class to fix bugs on mobile/tablet
+
 **index-style.css**
+
 - Changed line 71 from color: white; to color: rgb(38, 150, 255);
 - Added text-decoration: none on line 73
 - Changed line 79 from color: white; to color: purple;
 - Added text-decoration: underline on line 87
+
 **index.html**
 - Optimization
+
 **nav.css**
 - Added text-decoration: underline; on lines 105 and 110
 - Added color: #fab7af; on line 119
+
 **osu-skin/HOME.html**
+
 - Added a nav bar on top (lines 25-34)
 - Added header on top (lines 22-24)
 - Added a back button (lines 18-20)
 - Rewritten it instead of having links to click on and is now more modern/visually appealing
+
 **osu-skin/skin-sites.html**
+
 - Added a nav bar on top (lines 27-36)
 - Added header on top (lines 23-26)
 
 ### 9/8/2024
 **Extra notes**
+
 Finally gonna organize how I write my change logs as this is a big revamp to my website as it took the whole day to rewrite everything, but I did it. I will start working on rewriting the osu skin pages and will probably launch it by tmw
+
 **Files**
+
 - Made a old_img folder in the image folder
 - Added a new mback.gif and a new setup pic and put the old ones into the old_img folder
 - Added a 404.css
@@ -38,17 +55,23 @@ Finally gonna organize how I write my change logs as this is a big revamp to my 
 - Added a index.js file
 - Added a nav.css file
 - Renamed style2w.css to stuff.css
+
 **index.html , original.html , and birthdays.html**
+
 - Changed line 4 from &lt;link rel="shortcut icon" type="image/png" href="image/logo.jpg"> to &lt;link rel="shortcut icon" type="image/jpg" href="image/logo.jpg">
 - Added &lt;link rel="stylesheet" href="nav.css"> at line 6
 - Added a nav bar on top (Lines 18-41)
 - Replaced the js script to index.js
 - Added romanji lyrics in my about me (line 226-230)
+
 **index-style.css**
+
 - Added lines 1-5 to change scrollbar-color and some other stuff
 - Added a niger class, replacing the awwawa class
 - Added classes for my about me card that are displayed on index.html , original.html , and birthdays.html (lines 553-576)
+
 **stuff.css**
+
 - Added a sectionHeading heading class and an h3 class in stuff.css (previously named style2w.css)(lines 20-30)
 - Completely removed the sidebar class as the sidebar is no longer needed and is being replaced by the nav bar that is displayed in index.html , original.html , and birthdays.html
 - Added a header class (lines 39-40)
@@ -56,12 +79,18 @@ Finally gonna organize how I write my change logs as this is a big revamp to my 
 - added a img class (lines 64-66)
 - Changed the mback class so the back button displayed at the top left is now displayed at the bottom right
 - Removed useless comments
+
 **.htaccess**
+
 - Rewrote it to the new 404.html and 403.html files
+
 **stuff.html**
+
 - Replaced line 3 from &lt;link rel="shortcut icon" type="image/png" href="image/logo.jpg"> to &lt;link rel="shortcut icon" type="image/jpg" href="image/logo.jpg">
 - Added a nav bar on top, replacing the sidebar
+
 **stuff.js**
+
 - Everything in the stuff.js file has now moved to the index.js file making this a completely new file
 - In this new file, it's just a script that displays all of my peripherals and such to make it easier for me to add/replace and remove links if I need too
 
