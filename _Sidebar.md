@@ -8,6 +8,7 @@
     - [Infinityfree/Github](https://github.com/ParaliyzedEvo/Website/wiki/Hosting-Service#infinityfreegithub)
 
 - Changelogs (latest to oldest)
+    - [9/25/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#9252024)
     - [9/9/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#992024)
     - [9/8/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#982024)
     - [8/11/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#8112024)
