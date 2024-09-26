@@ -67,7 +67,7 @@ Whoopsy, delayed the update by two weeks but I finally did it! (Also changed the
 - index.js
     - Added a spotify class
 - index-style.css
-    - Addeda spotify class and changed some stuff regarding on links
+    - Added a spotify class and changed some stuff regarding on links
 - nav.css
     - Added a spotify class
 - stuff.js
