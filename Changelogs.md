@@ -1,4 +1,7 @@
 ### 9/25/2024
+- Just added a license for the repo
+
+### 9/25/2024
 **Notes**
 
 Whoopsy, delayed the update by two weeks but I finally did it! (Also changed the formating again lol)
