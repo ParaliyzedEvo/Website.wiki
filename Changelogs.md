@@ -1,3 +1,6 @@
+### 10/27/2024
+- Added a HEADER.html and a .htaccess folder to add a directory listing for paths like paraliyzed.net/image or sum like that
+
 ### 9/26/2024
 - Just added a license for the repo
 
