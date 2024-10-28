@@ -2,7 +2,6 @@
 
 - Software
     - [Notepad++](https://github.com/ParaliyzedEvo/Website/wiki/Software-Hosting-Service#notepad)
-    - [Hosting Service](https://github.com/ParaliyzedEvo/Website/wiki/Software-Hosting-Service#notepad)
 
 - Hosting Service
     - [Infinityfree/Github](https://github.com/ParaliyzedEvo/Website/wiki/Hosting-Service#infinityfreegithub)
