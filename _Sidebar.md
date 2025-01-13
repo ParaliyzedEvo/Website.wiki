@@ -7,6 +7,7 @@
     - [Infinityfree/Github](https://github.com/ParaliyzedEvo/Website/wiki/Hosting-Service#infinityfreegithub)
 
 - Changelogs (latest to oldest)
+    - As of 1/12/2025, I'm not going to update the changelog anymore. Read the commits cause I actually put stuff in there now.
     - [10/29/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#10292024)
     - [10/27/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#10272024)
     - [9/26/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#9262024)
