@@ -1,3 +1,6 @@
+### 1/12/2025
+- As of 1/12/2025, I'm not going to update the changelog anymore. Read the commits cause I actually put stuff in there now.
+
 ### 10/29/2024
 - Removed HEADER.html and a .htaccess in the subdirectories and instead put it in the root directory instead as it's easier that way and better that way.
 
