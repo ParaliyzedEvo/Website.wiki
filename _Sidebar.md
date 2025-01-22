@@ -1,12 +1,12 @@
 # Table of Contents
 
-- Software
+- [Software](https://github.com/ParaliyzedEvo/Website/wiki/Software)
     - [Notepad++](https://github.com/ParaliyzedEvo/Website/wiki/Software#notepad)
 
-- Hosting Service
+- [Hosting Service](https://github.com/ParaliyzedEvo/Website/wiki/Hosting-Service)
     - [Infinityfree/Github](https://github.com/ParaliyzedEvo/Website/wiki/Hosting-Service#infinityfreegithub)
 
-- Changelogs (latest to oldest)
+- [Changelogs](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs) (latest to oldest)
     - As of 1/12/2025, I'm not going to update the changelog anymore. Read the commits cause I actually put stuff in there now.
     - [1/12/2025](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#1122025)
     - [10/29/2024](https://github.com/ParaliyzedEvo/Website/wiki/Changelogs#10292024)
