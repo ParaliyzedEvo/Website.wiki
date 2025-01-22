@@ -1,7 +1,11 @@
 # Table of Contents
 
 - [Software](https://github.com/ParaliyzedEvo/Website/wiki/Software)
-    - [Notepad++](https://github.com/ParaliyzedEvo/Website/wiki/Software#notepad)
+    - ~~[Notepad++](https://github.com/ParaliyzedEvo/Website/wiki/Software#notepad)~~
+    - [Visual Studio Code](https://github.com/ParaliyzedEvo/Website/wiki/Software#visual-studio-code)
+    - [Git](https://git-scm.com/downloads)
+    - [Git LFS](https://git-lfs.com/)
+    - [Docker](https://www.docker.com/products/docker-desktop/)
 
 - [Hosting Service](https://github.com/ParaliyzedEvo/Website/wiki/Hosting-Service)
     - [Infinityfree/Github](https://github.com/ParaliyzedEvo/Website/wiki/Hosting-Service#infinityfreegithub)
