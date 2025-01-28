@@ -1,0 +1,1 @@
+[![Image](https://osekai.net/profiles/img/banner.svg?id=19637339)](https://paraliyzed.net/)
