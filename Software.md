@@ -15,7 +15,7 @@ Extension used:
 Using this as a way to push stuff to the GitHub repo without having to manually to it.
 
 ### [Git LFS](https://git-lfs.com/)
-A plugin for git. TLDR; Basically makes files that can't be uploaded to GitHub (100 mb file size limit), still upload to GitHub.
+A plugin for git. TLDR: Basically makes files that can't be uploaded to GitHub (100 mb file size limit), still upload to GitHub.
 
 ### [Docker](https://www.docker.com/products/docker-desktop/)
 Needed to run the website locally and needed for the VSCode extension [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker).
